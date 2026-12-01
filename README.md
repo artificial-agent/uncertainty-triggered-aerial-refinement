@@ -37,6 +37,7 @@ table, and field summary are filled in from the submitted paper. Figures under
 | `result_field_decision.jpg` | `route11_trial11_intervention3_decision_overview` |
 | `result_platforms.jpg` | `fig_platforms_bold` |
 | `social_preview.jpg` | 1200x630 crop of the hero, for link previews |
+| `favicon.svg` | quadrotor mark (source of truth); `favicon.ico` (16/32/48) and `apple-touch-icon.png` (180) are renders of it |
 
 Still optional: a short muted teaser clip at `static/videos/teaser.mp4` (swap it in for the
 teaser image), and the paper PDF at `static/pdfs/paper.pdf` once it can be released.
